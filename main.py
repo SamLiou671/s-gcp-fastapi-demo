@@ -18,12 +18,13 @@ def health():
 
 @app.get("/health")
 def health();
-return {"status": "ok"}
+    return {"status": "ok"}
+
 @app.get("/test")
-I
 def test():
-return {"message": "Hello from GCP Auto Deploy v1!"}
+    return {"message": "Hello from GCP Auto Deploy v1!"}
+
 @app.get("/version")
 def test():
-return {"message": "v3"}
+    return {"message": "v3"}
 
