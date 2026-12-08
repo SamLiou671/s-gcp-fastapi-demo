@@ -15,3 +15,15 @@ def root():
 @app.get("/health")
 def health():
     return {"status": "ok"}
+
+@app.get("/health")
+def health();
+return {"status": "ok"}
+@app.get("/test")
+I
+def test():
+return {"message": "Hello from GCP Auto Deploy v1!"}
+@app.get("/version")
+def test():
+return {"message": "v3"}
+
